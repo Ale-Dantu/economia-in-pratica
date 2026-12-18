@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a111d" />
+    <meta name="description" content="Una guida visuale di economia aziendale con mappa dei conti, risolutore guidato e piano dei conti per il triennio." />
+    <title>Economia in pratica — Contabilità aziendale</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Economia in pratica, home">
+        <span class="brand-mark">ep<span>.</span></span>
+        <span class="brand-name">Economia <span>in pratica</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a class="nav-link active" href="#home">Panoramica</a>
+        <a class="nav-link" href="#risolutore">Risolvi esercizio</a>
+        <a class="nav-link" href="#piano-conti">Piano dei conti</a>
+      </nav>
+      <a class="top-cta" href="#piano-conti">Piano dei conti <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero page-shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> ECONOMIA AZIENDALE · INFORMATICA</div>
+          <h1>La contabilità,<br /><em>vista con chiarezza.</em></h1>
+          <p class="hero-text">Una mappa per orientarsi tra conti finanziari, conti economici e gli argomenti del triennio.</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#mappa">Esplora la mappa <span aria-hidden="true">↓</span></a>
+            <a class="secondary-button" href="#piano-conti">Vai al programma <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-metrics" aria-label="Il progetto in breve">
+            <div><b>III—V</b><span>anni scolastici</span></div>
+            <div><b>2</b><span>famiglie di conti</span></div>
+            <div><b>1</b><span>metodo: partita doppia</span></div>
+          </div>
+          <div class="hero-note"><span class="note-icon">✳</span><span>Un percorso da costruire, un concetto alla volta.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustrazione di una mappa contabile">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-card art-card-main">
+            <div class="art-card-top"><span>MAPPA DEI CONTI</span><span class="live-dot"></span></div>
+            <div class="art-chart">
+              <div class="chart-stem"></div>
+              <div class="chart-node node-a"><span class="node-icon">€</span><span><b>Finanziari</b><small>Liquidità · crediti · debiti</small></span><i>↗</i></div>
+              <div class="chart-node node-b"><span class="node-icon node-icon-blue">↗</span><span><b>Economici</b><small>Patrimonio · costi · ricavi</small></span><i>↘</i></div>
+              <div class="chart-bottom"><span>2 grandi famiglie</span><span>III · IV · V <b>→</b></span></div>
+            </div>
+          </div>
+          <div class="art-sticker sticker-top"><span>+</span> IMPARA FACENDO</div>
+          <div class="art-sticker sticker-bottom"><span class="sticker-spark">✳</span> 3 · 4 · 5</div>
+          <div class="art-mini"><span class="mini-label">MODULO ATTIVO</span><b>Le categorie<br />dei conti</b><span class="mini-line"></span><span class="mini-foot">Avvio percorso · 01</span></div>
+        </div>
+      </section>
+
+      <section class="overview page-shell" id="mappa">
+        <div class="section-heading">
+          <div><div class="eyebrow section-eyebrow">01 — LO SCHEMA DEL LIBRO</div><h2>La classificazione<br /><em>dei conti aziendali.</em></h2></div>
+          <p class="section-intro">La mappa segue lo schema della pagina che hai inviato: dalle categorie dei conti alle situazioni patrimoniale ed economica.</p>
+        </div>
+        <div class="map-scroll" role="region" aria-label="Schema digitale della classificazione dei conti" tabindex="0">
+          <svg class="account-map" viewBox="0 0 1240 650" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Classificazione dei conti finanziari ed economici</title>
+            <desc id="map-desc">I conti finanziari e i conti economici di patrimonio confluiscono nei conti patrimoniali e nella situazione patrimoniale. I conti economici d’esercizio confluiscono nella situazione economica.</desc>
+            <defs>
+              <marker id="arrow" markerWidth="12" markerHeight="12" viewBox="0 0 12 12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11Q4 6 1 1Z" fill="#9affdf" stroke="#9affdf" stroke-linejoin="round" /></marker>
+              <filter id="wobble" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="12" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
+            </defs>
+            <g class="map-lines">
+              <path d="M310 85 C310 93 310 101 310 108 M110 108 C220 106 405 110 515 108" />
+              <path class="arrowed" d="M110 108 C108 118 112 128 110 137" />
+              <path class="arrowed" d="M245 108 C243 118 247 128 245 137" />
+              <path class="arrowed" d="M380 108 C378 118 382 128 380 137" />
+              <path class="arrowed" d="M515 108 C513 118 517 128 515 137" />
+              <path d="M930 85 C930 93 930 101 930 108 M680 108 C790 106 1080 110 1180 108" />
+              <path class="arrowed" d="M680 108 C678 118 682 128 680 137" />
+              <path class="arrowed" d="M845 108 C843 118 847 128 845 137" />
+              <path class="arrowed" d="M1010 108 C1008 118 1012 128 1010 137" />
+              <path class="arrowed" d="M1175 108 C1173 118 1177 128 1175 137" />
+              <path d="M110 225 C108 233 112 242 110 250 M245 225 C243 233 247 242 245 250 M380 225 C378 233 382 242 380 250 M515 225 C513 233 517 242 515 250 M110 250 C220 248 405 252 515 250" />
+              <path class="arrowed" d="M310 250 C310 282 327 305 354 326 C382 348 405 369 414 390 C414 398 414 407 414 414" />
+              <path d="M680 225 C678 233 682 242 680 250 M845 225 C843 233 847 242 845 250 M1010 225 C1008 233 1012 242 1010 250 M680 250 C780 248 913 252 1010 250" />
+              <path class="arrowed" d="M845 250 C845 274 827 292 800 301 H565 C537 301 514 322 506 350 V414" />
+              <path class="arrowed" d="M1175 225 C1175 258 1175 290 1175 319 C1175 336 1162 348 1145 348 H948 C938 348 930 356 930 371 V414" />
+              <path class="arrowed" d="M460 489 C457 506 464 523 460 540" />
+              <path class="arrowed" d="M930 489 C934 506 927 523 930 540" />
+            </g>
+            <g class="map-root financial-root"><rect x="50" y="25" width="520" height="60" rx="12"/><text x="310" y="62" text-anchor="middle">CONTI FINANZIARI</text></g>
+            <g class="map-root economic-root"><rect x="670" y="25" width="520" height="60" rx="12"/><text x="930" y="62" text-anchor="middle">CONTI ECONOMICI</text></g>
+            <g class="map-node financial-node" transform="rotate(-.8 110 181)"><rect x="45" y="137" width="130" height="88" rx="10"/><text x="110" y="176" text-anchor="middle"><tspan x="110">Disponibilità</tspan><tspan x="110" dy="19">liquide</tspan></text></g>
+            <g class="map-node financial-node" transform="rotate(.7 245 181)"><rect x="180" y="137" width="130" height="88" rx="10"/><text x="245" y="176" text-anchor="middle"><tspan x="245">Crediti</tspan><tspan x="245" dy="19">e debiti</tspan></text></g>
+            <g class="map-node financial-node" transform="rotate(-.5 380 181)"><rect x="315" y="137" width="130" height="88" rx="10"/><text x="380" y="186" text-anchor="middle">Ratei</text></g>
+            <g class="map-node financial-node" transform="rotate(.8 515 181)"><rect x="450" y="137" width="130" height="88" rx="10"/><text x="515" y="176" text-anchor="middle"><tspan x="515">Fondi rischi</tspan><tspan x="515" dy="19">e oneri</tspan></text></g>
+            <g class="map-node economic-node" transform="rotate(.7 680 181)"><rect x="615" y="137" width="130" height="88" rx="10"/><text x="680" y="176" text-anchor="middle"><tspan x="680">Di patrimonio</tspan><tspan x="680" dy="19">netto</tspan></text></g>
+            <g class="map-node economic-node" transform="rotate(-.8 845 181)"><rect x="780" y="137" width="130" height="88" rx="10"/><text x="845" y="166" text-anchor="middle"><tspan x="845">Costi pluriennali</tspan><tspan x="845" dy="17">(e loro</tspan><tspan x="845" dy="17">rettifiche)</tspan></text></g>
+            <g class="map-node economic-node" transform="rotate(.6 1010 181)"><rect x="945" y="137" width="130" height="88" rx="10"/><text x="1010" y="176" text-anchor="middle"><tspan x="1010">Costi e ricavi</tspan><tspan x="1010" dy="19">sospesi</tspan></text></g>
+            <g class="map-node economic-node" transform="rotate(-.7 1175 181)"><rect x="1110" y="137" width="130" height="88" rx="10"/><text x="1175" y="166" text-anchor="middle"><tspan x="1175">Costi e ricavi</tspan><tspan x="1175" dy="17">di esercizio</tspan><tspan x="1175" dy="17">(e loro rettifiche)</tspan></text></g>
+            <g class="map-root patrimonial-root"><rect x="310" y="414" width="300" height="75" rx="12"/><text x="460" y="459" text-anchor="middle">CONTI PATRIMONIALI</text></g>
+            <g class="map-root exercise-root"><rect x="800" y="414" width="260" height="75" rx="12"/><text x="930" y="448" text-anchor="middle"><tspan x="930">CONTI ECONOMICI</tspan><tspan x="930" dy="17">D’ESERCIZIO</tspan></text></g>
+            <g class="map-output"><path d="M310 540H610L580 600H340Z"/><text x="460" y="577" text-anchor="middle">Situazione patrimoniale</text></g>
+            <g class="map-output"><path d="M800 540H1060L1030 600H830Z"/><text x="930" y="577" text-anchor="middle">Situazione economica</text></g>
+            <g class="map-arrow-tips" aria-hidden="true">
+              <path d="M104 129L110 137L116 129"/><path d="M239 129L245 137L251 129"/><path d="M374 129L380 137L386 129"/><path d="M509 129L515 137L521 129"/>
+              <path d="M674 129L680 137L686 129"/><path d="M839 129L845 137L851 129"/><path d="M1004 129L1010 137L1016 129"/><path d="M1169 129L1175 137L1181 129"/>
+              <path d="M406 405L414 414L422 405"/><path d="M498 405L506 414L514 405"/><path d="M922 405L930 414L938 405"/>
+              <path d="M452 531L460 540L468 531"/><path d="M922 531L930 540L938 531"/>
+            </g>
+          </svg>
+        </div>
+        <div class="map-footnote"><span>✳</span><p><b>Come leggere le frecce</b> — i primi tre gruppi economici, insieme ai conti finanziari, confluiscono nei conti patrimoniali; i costi e ricavi d’esercizio formano la situazione economica.</p></div>
+      </section>
+
+      <section class="solver-section" aria-labelledby="solver-title">
+        <div class="page-shell solver-inner">
+          <div class="section-heading solver-heading" id="risolutore">
+            <div><div class="eyebrow section-eyebrow">02 — LABORATORIO CONTABILE</div><h2 id="solver-title">Una traccia, una scrittura.<br /><em>Passo dopo passo.</em></h2></div>
+            <p class="section-intro">Descrivi una singola operazione aziendale: il risolutore individua i conti, calcola l’IVA quando indicata e controlla che Dare e Avere tornino.</p>
+          </div>
+          <div class="solver-layout">
+            <form class="solver-card solver-form" id="exercise-solver">
+              <label class="solver-label" for="exercise-text">TESTO DELL’ESERCIZIO</label>
+              <textarea id="exercise-text" rows="4" placeholder="Es. L’azienda acquista merci per 1.000 euro più IVA al 22% a credito." required></textarea>
+              <div class="solver-examples" aria-label="Esempi da provare">
+                <span>PROVA UN ESEMPIO</span>
+                <button type="button" data-example="L’azienda acquista merci per 1.000 euro più IVA al 22% a credito.">Acquisto merci</button>
+                <button type="button" data-example="Vendute merci per 1.500 euro più IVA al 22%, con incasso tramite banca.">Vendita</button>
+                <button type="button" data-example="Pagata tramite banca una fattura del fornitore di 1.220 euro.">Pagamento</button>
+                <button type="button" data-example="Ricevuto un mutuo bancario di 15.000 euro, accreditato sul conto corrente.">Mutuo</button>
+              </div>
+              <div class="solver-form-footer">
+                <span><i class="solver-status-dot"></i><span id="solver-mode">AI disponibile quando colleghi il server</span></span>
+                <button class="solver-submit" type="submit"><span id="solver-submit-label">Risolvi esercizio</span><span aria-hidden="true">↗</span></button>
+              </div>
+            </form>
+            <div class="solver-output-wrap">
+              <div class="solver-empty" id="solver-empty"><span aria-hidden="true">✳</span><b>Il tuo svolgimento apparirà qui</b><p>Scrivi l’operazione oppure scegli un esempio e premi “Risolvi esercizio”.</p></div>
+              <div class="solver-result" id="solver-result" aria-live="polite" hidden></div>
+            </div>
+          </div>
+          <p class="solver-disclaimer">Con il server AI attivo, la traccia viene inviata a OpenAI per l’elaborazione; l’uso dell’API può comportare costi separati dall’abbonamento ChatGPT. La chiave resta sul server e non viene esposta nella pagina. Senza collegamento AI restano disponibili gli esempi e alcune scritture comuni in modalità locale.</p>
+        </div>
+      </section>
+
+      <section class="years-section">
+        <div class="page-shell years-inner">
+          <div class="section-heading years-heading" id="piano-conti">
+            <div><div class="eyebrow section-eyebrow">03 — IL QUADRO DEI CONTI</div><h2>Le scritture contabili,<br /><em>per ogni anno.</em></h2></div>
+            <p class="section-intro">Consulta le operazioni di partita doppia del terzo, quarto o quinto anno. Ogni scheda mostra i conti movimentati e gli importi in Dare e Avere.</p>
+          </div>
+          <div class="year-tabs" role="tablist" aria-label="Seleziona l'anno scolastico">
+            <button class="year-tab selected" id="tab-3" role="tab" aria-selected="true" aria-controls="year-panel" data-year="3"><span>III</span><small>TERZO ANNO</small><i>↗</i></button>
+            <button class="year-tab" id="tab-4" role="tab" aria-selected="false" aria-controls="year-panel" data-year="4"><span>IV</span><small>QUARTO ANNO</small><i>↗</i></button>
+            <button class="year-tab" id="tab-5" role="tab" aria-selected="false" aria-controls="year-panel" data-year="5"><span>V</span><small>QUINTO ANNO</small><i>↗</i></button>
+          </div>
+          <div class="year-panel" id="year-panel" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+            <div class="panel-intro"><div><span class="panel-kicker" id="panel-kicker">ANNO III · LE BASI</span><h3 id="panel-title">Imparare il linguaggio contabile</h3><p id="panel-description">Dalle prime rilevazioni al metodo della partita doppia: le fondamenta per leggere la gestione aziendale.</p></div><span class="panel-badge">REGISTRO SCRITTURE</span></div>
+            <div class="entry-toolbar"><label class="search-box"><span aria-hidden="true">⌕</span><input id="entry-search" type="search" placeholder="Cerca una scrittura o un conto…" aria-label="Cerca scritture contabili" /></label><span id="entry-count" class="entry-count" aria-live="polite"></span></div>
+            <div class="entry-list" id="entry-list"></div>
+            <div class="panel-footer"><span><i class="footer-dot"></i> Ogni registrazione rispetta la quadratura Dare = Avere</span><span class="foot-note">Importi didattici d’esempio · IVA ordinaria</span></div>
+          </div>
+          <p class="disclaimer">Gli argomenti seguono la suddivisione dei tre volumi che hai fornito. Gli importi delle scritture sono esempi didattici; le aree teoriche e di analisi sono indicate come moduli di studio.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer page-shell"><a class="brand footer-brand" href="#home"><span class="brand-mark">ep<span>.</span></span><span class="brand-name">Economia <span>in pratica</span></span></a><span>Un progetto di economia aziendale e informatica</span><a href="#home">Torna su ↑</a></footer>
+  </body>
+</html>
